@@ -741,3 +741,11 @@ output/{novel_name}/
 MIT
 
 本项目积极参与并认可 [linux.do 社区](https://linux.do/)。
+
+
+## Citation
+If you use this implementation in your publication, please cite our paper.
+## Reproducibility
+Results are sensitive to hardware, dataset versions and random seeds.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
