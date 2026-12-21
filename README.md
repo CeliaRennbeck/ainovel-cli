@@ -763,3 +763,13 @@ Results are sensitive to hardware, dataset versions and random seeds.
 | **Observability** | Prometheus + Grafana, OpenTelemetry |
 | **CI/CD** | GitHub Actions, Helm |
 | **Infra** | AWS (EKS, RDS, S3) |
+
+
+## 🚀 Self-host
+You can deploy this project on your own infrastructure.
+Commercial self-host is allowed under license terms.
+## 💬 Discussion
+Deployment questions → Discussions; Bugs → Issues
+## 📄 License
+![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)
+[Apache-2.0](https://apache.org/licenses/LICENSE-2.0)
