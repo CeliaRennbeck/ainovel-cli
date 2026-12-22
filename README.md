@@ -773,3 +773,19 @@ Deployment questions → Discussions; Bugs → Issues
 ## 📄 License
 ![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)
 [Apache-2.0](https://apache.org/licenses/LICENSE-2.0)
+
+
+---
+
+## Table of Contents
+
+- [Installation](#installation)
+- [Quick Start](#quick-start)
+- [Configuration](#configuration)
+- [Usage](#usage)
+- [API](#api)
+- [Development](#development)
+- [Contributing](#contributing)
+- [License](#license)
+
+---
